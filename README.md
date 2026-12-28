@@ -25,19 +25,7 @@ Estimates tail risk across portfolio assets using stochastic simulation under hi
 * **Key Features:** 95% (and configurable) VaR and Conditional VaR (CVaR/Expected Shortfall), variance/covariance modeling, and multi-horizon path generation.
 * **Validation:** Compares simulated tail losses against realized historical drawdowns and analytical parametric baselines.
 
-### 2. Black-Litterman Portfolio Optimization
-
-Combines market-equilibrium implied returns with user-defined investor views using Bayesian updating to stabilize mean-variance weights.
-
-* **Key Features:** Equilibrium prior computation, configurable view confidence matrix ($\Omega$), and constrained weight optimization.
-* **Validation:** Evaluates out-of-sample weight stability, turnover, and concentration compared to naive sample-covariance mean-variance portfolios.
-
-### 3. XGBoost Equity-Ranking Pipeline
-
-Ranks large universes of equities from cross-sectional features and forward-return targets.
-
-* **Key Features:** Cross-sectional feature engineering, purged and embargoed validation splits, point-in-time data controls, and ranking or pairwise objectives.
-* **Validation:** Measures ranking quality with out-of-sample metrics and compares model performance against simple factor baselines.
+r baselines.
 
 ---
 
